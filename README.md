@@ -63,3 +63,7 @@ and free of personal information.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Run it as a Grok Bot
+
+Import the ready-made Bounty Hunter bot template: https://x.ai/bot/lApU6thLN5QrAzAxK4aeT
